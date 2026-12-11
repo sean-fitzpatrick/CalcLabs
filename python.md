@@ -13,7 +13,7 @@ If you're a student at the University of Lethbridge, you don't have to install a
 We have a cloud-based Jupyter *hub* located at [uleth.syzygy.ca](https://uleth.syzygy.ca).
 Log in with your University of Lethbridge credentials, and click on the button to open a new Python notebook:
 
-![screenshot of jupyter lab page showing python notebook button](imgs/jupyter.png)
+![screenshot of jupyter lab page showing python notebook button](./imgs/jupyter.png)
 
 In particular, this page can be opened as an [interactive notebook](./IntrotoPython.ipynb) if you want to try out the code.
 
